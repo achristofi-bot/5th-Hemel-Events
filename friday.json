@@ -1,18 +1,12 @@
 {
- "friday": "2026-12-04",
+ "friday": "2026-12-11",
  "holiday": "",
  "sections": [
   {
    "role": "squirrels",
    "title": "5th Hemel Squirrels",
    "time": "5pm–5:45pm",
-   "planned": [
-    {
-     "title": "Squirrel Faith Event",
-     "time": "4:45pm–6pm",
-     "location": "All Saints Church, Apsley"
-    }
-   ]
+   "planned": []
   },
   {
    "role": "beavers",
@@ -20,9 +14,14 @@
    "time": "6pm–7pm",
    "planned": [
     {
-     "title": "Beaver Christmas Party",
-     "time": "5:30pm–7pm",
-     "location": "1st Apsley Scout HQ"
+     "title": "5th Hemel Christmas Party",
+     "time": "",
+     "location": "AFC"
+    },
+    {
+     "title": "5th Adeyfield Beavers",
+     "time": "6pm–7pm",
+     "location": ""
     }
    ]
   },
@@ -32,9 +31,14 @@
    "time": "7pm–8:30pm",
    "planned": [
     {
-     "title": "Cub Christingle",
-     "time": "6:45pm–8:30pm",
-     "location": "Adeyfield Free Church (Plaza entrance), Maylands Avenue, HP2 4GZ"
+     "title": "5th Hemel Christmas Party",
+     "time": "",
+     "location": "AFC"
+    },
+    {
+     "title": "5th Adeyfield Cubs",
+     "time": "7pm–8:30pm",
+     "location": ""
     }
    ]
   }
