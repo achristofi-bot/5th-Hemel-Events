@@ -1,6 +1,6 @@
 {
- "friday": "2026-12-18",
- "holiday": "",
+ "friday": "2026-12-25",
+ "holiday": "Christmas holidays",
  "sections": [
   {
    "role": "squirrels",
@@ -12,25 +12,13 @@
    "role": "beavers",
    "title": "5th Hemel Beavers",
    "time": "6pm–7pm",
-   "planned": [
-    {
-     "title": "5th Adeyfield Beavers",
-     "time": "6pm–7pm",
-     "location": ""
-    }
-   ]
+   "planned": []
   },
   {
    "role": "cubs5",
    "title": "5th Hemel Cubs",
    "time": "7pm–8:30pm",
-   "planned": [
-    {
-     "title": "5th Adeyfield Cubs",
-     "time": "7pm–8:30pm",
-     "location": ""
-    }
-   ]
+   "planned": []
   }
  ]
 }
