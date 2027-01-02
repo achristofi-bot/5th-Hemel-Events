@@ -1,0 +1,24 @@
+{
+ "friday": "2027-01-08",
+ "holiday": "",
+ "sections": [
+  {
+   "role": "squirrels",
+   "title": "5th Hemel Squirrels",
+   "time": "5pm–5:45pm",
+   "planned": []
+  },
+  {
+   "role": "beavers",
+   "title": "5th Hemel Beavers",
+   "time": "6pm–7pm",
+   "planned": []
+  },
+  {
+   "role": "cubs5",
+   "title": "5th Hemel Cubs",
+   "time": "7pm–8:30pm",
+   "planned": []
+  }
+ ]
+}
